@@ -1,0 +1,10 @@
+Rev 1.1: 
+- Replaced header array with a 2x2 socket grid
+  -  Can now use commercial shunt to select (rated up to 10A), and sockets are spaced close enough that both cannot be plugged at the same time
+  -  Discussed using a SPDT switch, but had a very hard time finding one which meets the DC current requirement. Found a couple, but they were large and very expensive.
+  - Replaced header shorts for selecting CAN ID and enabling terminator with DIP switch
+  - Realised this is both a more friendly and denser way to do this
+- Added another CAN ID bit selector (3 bits now instead of 2)
+  - Had extra space, why not add a third bit. We are now planning to use quite a few of these, so that extra bit might come in handy
+- Replaced screw terminal for CAN with 2-pin Molex SL
+  - This is what most FIRST robotics teams use. Molex donates kits for them. Hoping they'll send us one. Potentially will come with a fancy crimping tool, would come in handy.
