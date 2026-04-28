@@ -1,0 +1,6 @@
+*.step binary
+*.kicad_sym binary
+*.kicad_mod binary
+*.kicad_pro binary
+*.kicad_pcb binary
+*.kicad_sch binary
