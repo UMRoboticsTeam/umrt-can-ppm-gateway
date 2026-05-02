@@ -10,7 +10,7 @@
 		(company "UMRT")
 	)
 	(lib_symbols
-		(symbol "1719720002:1719720002"
+		(symbol "1719710002:1719710002"
 			(body_styles demorgan)
 			(pin_names
 				(offset 0.254)
@@ -30,7 +30,7 @@
 					)
 				)
 			)
-			(property "Value" "1719720002"
+			(property "Value" "1719710002"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -40,7 +40,7 @@
 					)
 				)
 			)
-			(property "Footprint" "CONN_1719720000-SD_02_MOL"
+			(property "Footprint" "CONN_1719710000-SD_02_MOL"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -52,7 +52,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.molex.com/en-us/products/part-detail-pdf/1719720002?display=pdf"
+			(property "Datasheet" "https://www.molex.com/en-us/products/part-detail-pdf/1719710002?display=pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -85,7 +85,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "1719720002"
+			(property "ki_keywords" "1719710002"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -96,7 +96,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "CONN_1719720000-SD_02_MOL"
+			(property "ki_fp_filters" "CONN_1719710000-SD_02_MOL"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -107,7 +107,7 @@
 					)
 				)
 			)
-			(symbol "1719720002_1_1"
+			(symbol "1719710002_1_1"
 				(polyline
 					(pts
 						(xy 5.08 2.54) (xy 5.08 -5.08)
@@ -265,7 +265,7 @@
 					)
 				)
 			)
-			(symbol "1719720002_1_2"
+			(symbol "1719710002_1_2"
 				(polyline
 					(pts
 						(xy 5.08 2.54) (xy 5.08 -5.08)
@@ -1066,228 +1066,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Conn_01x03_Pin"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x03_Pin"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x03, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x03_Pin_1_1"
-				(rectangle
-					(start 0.8636 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 0.8636 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0.8636 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:Conn_01x06_Pin"
 			(pin_names
 				(offset 1.016)
@@ -1623,6 +1401,496 @@
 						)
 					)
 					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Custom:Conn_3x3_Shrouded"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J6"
+				(at 0.635 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_3x3_Shrouded"
+				(at 0.635 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://content.harwin.com/m/847482046069c548/original/PD008-Product-Datasheet-INDESS-range-M20-and-M22-BBi.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Digikey" "https://www.digikey.ca/en/products/detail/harwin-inc/M20-9990346/3728228"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "KiLib_Generator" "https://www.digikey.ca/en/products/detail/harwin-inc/M20-9990346/3728228"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_3x3_Shrouded_1_1"
+				(rectangle
+					(start 0.8636 3.937)
+					(end 0 3.683)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -3.683)
+					(end 0 -3.937)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 3.81) (xy 0.8636 3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -3.81) (xy 0.8636 -3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 11.0236 3.937)
+					(end 10.16 3.683)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 11.0236 0.127)
+					(end 10.16 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 11.0236 -3.683)
+					(end 10.16 -3.937)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 11.43 3.81) (xy 11.0236 3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 11.43 0) (xy 11.0236 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 11.43 -3.81) (xy 11.0236 -3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 21.1836 3.937)
+					(end 20.32 3.683)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 21.1836 0.127)
+					(end 20.32 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 21.1836 -3.683)
+					(end 20.32 -3.937)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 21.59 3.81) (xy 21.1836 3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 21.59 0) (xy 21.1836 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 21.59 -3.81) (xy 21.1836 -3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 3.81 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -3.81 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 3.81 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 0 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -3.81 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 3.81 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 0 180)
+					(length 3.81)
+					(name "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -3.81 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3983,8 +4251,8 @@
 		(uuid "669cd774-338a-4cd7-b04a-f9c980530d18")
 	)
 	(rectangle
-		(start 81.915 117.475)
-		(end 115.57 156.845)
+		(start 80.01 107.95)
+		(end 132.08 139.7)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3996,7 +4264,7 @@
 	)
 	(text "Servo Motors"
 		(exclude_from_sim no)
-		(at 88.138 116.332 0)
+		(at 87.122 110.744 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4074,6 +4342,12 @@
 		(uuid "22177cdb-8550-4be5-8ad8-dec49a730728")
 	)
 	(junction
+		(at 100.33 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "464bb889-275e-468b-9b6a-508d9fb986a5")
+	)
+	(junction
 		(at 45.72 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4098,6 +4372,12 @@
 		(uuid "7c3b224f-5523-4a3f-a2ae-4e8e57194819")
 	)
 	(junction
+		(at 90.17 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8211e82d-b144-4f92-8cd0-2259e2f3a949")
+	)
+	(junction
 		(at 127 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4114,12 +4394,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bf820574-dfff-4a88-8be0-446516014250")
-	)
-	(junction
-		(at 86.36 128.27)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c1b9367e-012f-412d-bd41-4f986a1bba83")
 	)
 	(junction
 		(at 72.39 71.12)
@@ -4144,6 +4418,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f6bebe52-22de-4874-8bd2-9bac2240a9b5")
+	)
+	(junction
+		(at 100.33 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fbd7ece4-fd37-4f26-923b-1abc05c2ce08")
 	)
 	(no_connect
 		(at 132.08 80.01)
@@ -4182,10 +4462,6 @@
 		(uuid "71cfff34-7bcf-4974-b3fd-aaac89512c0f")
 	)
 	(no_connect
-		(at 162.56 72.39)
-		(uuid "829441bc-312f-44dd-b654-31f40f5528fc")
-	)
-	(no_connect
 		(at 48.26 83.82)
 		(uuid "c40c8679-7939-4720-b9ed-5f5648797daf")
 	)
@@ -4221,6 +4497,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 128.27) (xy 110.49 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "074ea6fe-daca-4830-a1f7-351d66c817aa")
+	)
+	(wire
+		(pts
 			(xy 191.77 57.15) (xy 191.77 62.23)
 		)
 		(stroke
@@ -4231,6 +4517,26 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 128.27) (xy 100.33 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ba4ad50-bf68-4649-85f1-1bbe7a3bcaa7")
+	)
+	(wire
+		(pts
+			(xy 110.49 130.81) (xy 110.49 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bc3d726-220d-405c-84f0-c27f2965d6cc")
+	)
+	(wire
+		(pts
 			(xy 48.26 81.28) (xy 49.53 81.28)
 		)
 		(stroke
@@ -4238,16 +4544,6 @@
 			(type default)
 		)
 		(uuid "0cb60d17-df57-4702-ab97-5c0cb8e82819")
-	)
-	(wire
-		(pts
-			(xy 97.79 130.81) (xy 96.52 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f817ba1-2f3b-41f3-881d-342cfb9cfca5")
 	)
 	(wire
 		(pts
@@ -4271,7 +4567,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 128.27) (xy 97.79 128.27)
+			(xy 67.31 128.27) (xy 90.17 128.27)
 		)
 		(stroke
 			(width 0)
@@ -4311,6 +4607,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 127) (xy 90.17 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e0c230e-e0ad-49ea-8a6f-bb1bd6ace7a2")
+	)
+	(wire
+		(pts
 			(xy 72.39 60.96) (xy 72.39 62.23)
 		)
 		(stroke
@@ -4338,6 +4644,16 @@
 			(type default)
 		)
 		(uuid "33f28b5e-0798-4d86-b5e3-de052e33cb29")
+	)
+	(wire
+		(pts
+			(xy 90.17 132.08) (xy 100.33 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3449e103-21b4-4975-83d1-4381af9608d4")
 	)
 	(wire
 		(pts
@@ -4378,6 +4694,36 @@
 			(type default)
 		)
 		(uuid "3769ba6e-3a0a-4c01-b9d4-49c8b84b521e")
+	)
+	(wire
+		(pts
+			(xy 100.33 118.11) (xy 100.33 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "428c84ef-df6d-4aff-90e9-021d796a248b")
+	)
+	(wire
+		(pts
+			(xy 110.49 118.11) (xy 110.49 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4330d378-03ea-456f-bc7d-db4ebb5e3684")
+	)
+	(wire
+		(pts
+			(xy 162.56 72.39) (xy 163.83 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44360486-1222-490f-91b8-16a9af603a97")
 	)
 	(wire
 		(pts
@@ -4451,16 +4797,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 130.81) (xy 96.52 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "557d5d75-e6b6-4799-91ad-aeba0489afc3")
-	)
-	(wire
-		(pts
 			(xy 86.36 38.1) (xy 86.36 39.37)
 		)
 		(stroke
@@ -4471,13 +4807,13 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 149.86) (xy 96.52 149.86)
+			(xy 90.17 130.81) (xy 90.17 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "58e0cc06-8069-456e-b0f9-7caa5d0901fb")
+		(uuid "56e5c60b-8e6b-40c3-accb-340ffdb79ae9")
 	)
 	(wire
 		(pts
@@ -4498,6 +4834,16 @@
 			(type default)
 		)
 		(uuid "5a3f6f83-79bb-4a9e-b83d-a35e46414267")
+	)
+	(wire
+		(pts
+			(xy 100.33 127) (xy 100.33 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a524796-3f30-46ce-b2e7-15213ec78cca")
 	)
 	(wire
 		(pts
@@ -4561,6 +4907,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 118.11) (xy 109.22 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73f1ee99-84ca-4b4a-a241-06dd7cef3206")
+	)
+	(wire
+		(pts
 			(xy 234.95 119.38) (xy 234.95 123.19)
 		)
 		(stroke
@@ -4581,13 +4937,13 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 128.27) (xy 86.36 128.27)
+			(xy 236.22 50.8) (xy 237.49 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7b8bd6e4-cb3a-4b15-b060-d22bbd5f2e6e")
+		(uuid "7cf6972f-3b82-45a8-882f-ddf21aba62a8")
 	)
 	(wire
 		(pts
@@ -4598,6 +4954,26 @@
 			(type default)
 		)
 		(uuid "7fab2bf5-1b54-457b-8475-d03b68b7e209")
+	)
+	(wire
+		(pts
+			(xy 110.49 132.08) (xy 100.33 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81ab1ba5-f75e-47b3-8d74-049df6f4e724")
+	)
+	(wire
+		(pts
+			(xy 110.49 128.27) (xy 110.49 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8367b16d-d077-453f-aa1d-42bf31390ae4")
 	)
 	(wire
 		(pts
@@ -4618,6 +4994,16 @@
 			(type default)
 		)
 		(uuid "869198d9-f46f-46b5-8ea3-b5b79afbc4f1")
+	)
+	(wire
+		(pts
+			(xy 100.33 132.08) (xy 100.33 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87a56c32-c029-4ff0-a9b3-33f633462403")
 	)
 	(wire
 		(pts
@@ -4681,6 +5067,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 118.11) (xy 90.17 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95b36d4b-d9f3-49ba-b078-73f981ce4661")
+	)
+	(wire
+		(pts
 			(xy 194.31 57.15) (xy 191.77 57.15)
 		)
 		(stroke
@@ -4728,16 +5124,6 @@
 			(type default)
 		)
 		(uuid "a2ec495a-3715-4e84-bb6b-3575e0fbbf69")
-	)
-	(wire
-		(pts
-			(xy 96.52 144.78) (xy 97.79 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a70abf9c-ce4b-4666-9a4d-086e62bba0eb")
 	)
 	(wire
 		(pts
@@ -4811,16 +5197,6 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 53.34) (xy 237.49 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c01526b7-75df-4ee6-bbae-4caf1f5f1490")
-	)
-	(wire
-		(pts
 			(xy 53.34 137.16) (xy 53.34 138.43)
 		)
 		(stroke
@@ -4861,13 +5237,13 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 149.86) (xy 96.52 151.13)
+			(xy 100.33 118.11) (xy 99.06 118.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c5f0a4ff-0cbb-4a42-a18e-6d4b9d3831f4")
+		(uuid "c61657e9-b0f1-4ea9-aa08-8906aaf9480c")
 	)
 	(wire
 		(pts
@@ -4898,16 +5274,6 @@
 			(type default)
 		)
 		(uuid "cd73b8d3-922a-41bb-8bab-89a282b8ad1b")
-	)
-	(wire
-		(pts
-			(xy 236.22 50.8) (xy 237.49 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cdf785e8-68d9-4a6b-a1ff-4ca2607bc20e")
 	)
 	(wire
 		(pts
@@ -4951,6 +5317,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 118.11) (xy 88.9 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d80b82d8-9a06-4ff9-b912-9ea87ea91619")
+	)
+	(wire
+		(pts
 			(xy 127 30.48) (xy 127 29.21)
 		)
 		(stroke
@@ -4961,16 +5337,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 128.27) (xy 86.36 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dad7ece8-4f45-4781-9a65-81d0cada62c2")
-	)
-	(wire
-		(pts
 			(xy 30.48 109.22) (xy 26.67 109.22)
 		)
 		(stroke
@@ -4978,16 +5344,6 @@
 			(type default)
 		)
 		(uuid "db49140c-1673-4cb4-b8e3-a1007fb2f57f")
-	)
-	(wire
-		(pts
-			(xy 96.52 125.73) (xy 97.79 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dff63be4-4913-4bd4-ae7e-8da2884e0739")
 	)
 	(wire
 		(pts
@@ -5031,16 +5387,6 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 147.32) (xy 86.36 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb6ce486-6f03-47f3-a27f-b85ea679b664")
-	)
-	(wire
-		(pts
 			(xy 162.56 69.85) (xy 163.83 69.85)
 		)
 		(stroke
@@ -5058,6 +5404,16 @@
 			(type default)
 		)
 		(uuid "f24f78e4-b078-4dce-911a-48d4f09521ed")
+	)
+	(wire
+		(pts
+			(xy 236.22 53.34) (xy 237.49 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3090d9f-240d-47a7-b01b-d6e056cf9627")
 	)
 	(wire
 		(pts
@@ -5241,9 +5597,9 @@
 			)
 		)
 	)
-	(global_label "PPM1"
+	(global_label "PPM3"
 		(shape input)
-		(at 96.52 125.73 180)
+		(at 88.9 118.11 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5251,9 +5607,9 @@
 			)
 			(justify right)
 		)
-		(uuid "1e85bd2a-a1aa-4e45-bf5c-6d4b5dfd7ebd")
+		(uuid "1c783842-4bdb-4a4f-b335-a0f655cebdef")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.3339 125.73 0)
+			(at 80.7139 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5334,6 +5690,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "PPM1"
+		(shape input)
+		(at 109.22 118.11 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "35c7060d-c7a0-4f8a-aadd-401275dbf9d1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.0339 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -5577,6 +5957,30 @@
 			)
 		)
 	)
+	(global_label "PPM3"
+		(shape input)
+		(at 163.83 72.39 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aea3403f-5bc4-45b4-a3b8-13d3950fc711")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 172.0161 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "TXD"
 		(shape input)
 		(at 163.83 64.77 0)
@@ -5697,30 +6101,6 @@
 			)
 		)
 	)
-	(global_label "PPM2"
-		(shape input)
-		(at 96.52 144.78 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f0a95250-242a-46cf-bc70-6672acae3e69")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.3339 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "VDD"
 		(shape input)
 		(at 208.28 29.21 0)
@@ -5742,6 +6122,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "PPM2"
+		(shape input)
+		(at 99.06 118.11 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f7cef467-8bc2-4625-b11b-82621e5328b2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 90.8739 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -5838,7 +6242,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.tme.com/Document/7d9d972ae3468777f69ec2ee99897652/XT30U-M.pdf"
 			(at 24.13 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -6412,6 +6816,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 100.33 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1049e68a-91db-4d36-a1a9-5dc409e401dd")
+		(property "Reference" "#PWR01"
+			(at 100.33 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 100.33 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 100.33 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91d08251-b027-450f-b029-7449b6243dd5")
+		)
+		(instances
+			(project "Can-PPM Gateway"
+				(path "/4e8f7945-8584-4814-9acc-56d947c82163"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 86.36 34.29 0)
 		(unit 1)
@@ -6479,6 +6961,17 @@
 			)
 		)
 		(property "Digikey" "https://www.digikey.ca/en/products/detail/samsung-electro-mechanics/CL21B106KOQNNNE/3888530"
+			(at 86.36 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "https://www.digikey.ca/en/products/detail/samsung-electro-mechanics/CL21B106KOQNNNE/3888530"
 			(at 86.36 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -6661,6 +7154,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "https://www.digikey.ca/en/products/detail/kemet/C0805C103K4RECTU/8643796"
+			(at 115.57 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8a93f2ae-7ffb-4268-9562-ded2e423a767")
 		)
@@ -6677,9 +7181,8 @@
 		)
 	)
 	(symbol
-		(lib_id "1719720002:1719720002")
-		(at 237.49 53.34 0)
-		(mirror x)
+		(lib_id "1719710002:1719710002")
+		(at 237.49 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6689,7 +7192,7 @@
 		(dnp no)
 		(uuid "1e192770-0faa-408c-83a5-8c84cc15f30c")
 		(property "Reference" "J3"
-			(at 251.46 53.3401 0)
+			(at 251.46 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6700,7 +7203,7 @@
 			)
 		)
 		(property "Value" "1719720002"
-			(at 251.46 50.8001 0)
+			(at 251.46 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6710,8 +7213,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "1719720002:CONN_1719720000-SD_02_MOL"
-			(at 237.49 53.34 0)
+		(property "Footprint" "1719710002:CONN_1719710000-SD_02_MOL"
+			(at 237.49 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6722,8 +7225,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail-pdf/1719720002?display=pdf"
-			(at 237.49 53.34 0)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail-pdf/1719710002?display=pdf"
+			(at 237.49 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6735,7 +7238,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 237.49 53.34 0)
+			(at 237.49 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6850,6 +7353,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "https://www.digikey.ca/en/products/detail/microchip-technology/MCP2542FDT-E-SN/5975416"
+			(at 207.01 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "87faae2c-f817-4550-a459-bbfb97216e0d")
 		)
@@ -6881,85 +7395,6 @@
 			(project "Can-PPM Gateway"
 				(path "/4e8f7945-8584-4814-9acc-56d947c82163"
 					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 96.52 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "224fef26-924e-40de-be25-c28018ef01ff")
-		(property "Reference" "#PWR020"
-			(at 96.52 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 96.52 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "224bb9f1-9111-4007-8bfa-b641ad21b440")
-		)
-		(instances
-			(project "Can-PPM Gateway"
-				(path "/4e8f7945-8584-4814-9acc-56d947c82163"
-					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -7076,7 +7511,7 @@
 				)
 			)
 		)
-		(property "Footprint" "H3183-01:HARWIN_H3183-01"
+		(property "Footprint" "H3183-01:HARWIN_H3183-01_With_Shunt"
 			(at 38.1 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7401,6 +7836,17 @@
 			)
 		)
 		(property "Digikey" "https://www.digikey.ca/en/products/detail/yageo/RC0805JR-0710KL/728241"
+			(at 72.39 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "https://www.digikey.ca/en/products/detail/yageo/RC0805JR-0710KL/728241"
 			(at 72.39 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7740,6 +8186,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "https://www.digikey.ca/en/products/detail/kemet/C0805C104K5RACTU/411169"
+			(at 127 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "12f8cf2e-fcab-4ab8-8022-17164d06e37c")
 		)
@@ -7822,7 +8279,7 @@
 				)
 			)
 		)
-		(property "Digikey" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/865080345012/5728017"
+		(property "KiLib_Generator" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/865080345012/5728017"
 			(at 67.31 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7870,7 +8327,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uH"
 			(at 74.93 26.67 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7880,7 +8337,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "Inductor_SMD:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -7891,7 +8348,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_commercial_decoupling_mlz2012_en.pdf"
+		(property "Datasheet" ""
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -7902,7 +8359,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" ""
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -7913,8 +8370,8 @@
 				)
 			)
 		)
-		(property "Digikey" "https://www.digikey.ca/en/products/detail/tdk-corporation/MLZ2012N100LT000/2523500"
-			(at 74.93 29.21 90)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8098,8 +8555,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 102.87 147.32 0)
+		(lib_id "Custom:Conn_3x3_Shrouded")
+		(at 115.57 127 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -8110,7 +8567,7 @@
 		(dnp no)
 		(uuid "6a863e0b-5edc-4ba0-8f4c-e2b574066752")
 		(property "Reference" "J6"
-			(at 102.235 139.7 0)
+			(at 121.158 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8119,8 +8576,8 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 102.235 142.24 0)
+		(property "Value" "Conn_3x3_Shrouded"
+			(at 121.158 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8129,8 +8586,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 102.87 147.32 0)
+		(property "Footprint" "Custom:Conn_3x3_Shrouded"
+			(at 115.57 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8141,7 +8598,7 @@
 			)
 		)
 		(property "Datasheet" "https://content.harwin.com/m/847482046069c548/original/PD008-Product-Datasheet-INDESS-range-M20-and-M22-BBi.pdf"
-			(at 102.87 147.32 0)
+			(at 115.57 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8152,7 +8609,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 102.87 147.32 0)
+			(at 115.57 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8163,7 +8620,18 @@
 			)
 		)
 		(property "Digikey" "https://www.digikey.ca/en/products/detail/harwin-inc/M20-9990346/3728228"
-			(at 102.87 147.32 0)
+			(at 115.57 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "https://www.digikey.ca/en/products/detail/harwin-inc/M20-9990346/3728228"
+			(at 115.57 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8182,89 +8650,28 @@
 		(pin "1"
 			(uuid "f3e5d250-cf2f-4a43-a4ff-afc1be739f92")
 		)
+		(pin "4"
+			(uuid "2f377ca0-f36f-4dfe-ad03-c1bb7c55efab")
+		)
+		(pin "6"
+			(uuid "b45db47b-8389-488c-8d4f-288667d0b722")
+		)
+		(pin "7"
+			(uuid "7c0935d3-3453-44e6-b6b6-7e96eed40e95")
+		)
+		(pin "8"
+			(uuid "7182eb5d-b63d-4cc0-bcf3-162968b598c9")
+		)
+		(pin "5"
+			(uuid "3ec865e2-1430-413b-bac2-8cd5652edbeb")
+		)
+		(pin "9"
+			(uuid "a2ffe2c5-d724-48c1-9c88-f02e41ae39ce")
+		)
 		(instances
 			(project "Can-PPM Gateway"
 				(path "/4e8f7945-8584-4814-9acc-56d947c82163"
 					(reference "J6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 96.52 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "75978020-0979-4d93-a448-e92421da80f9")
-		(property "Reference" "#PWR021"
-			(at 96.52 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 96.52 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8c6391b8-cfc9-4954-bf6b-52814b71c1e0")
-		)
-		(instances
-			(project "Can-PPM Gateway"
-				(path "/4e8f7945-8584-4814-9acc-56d947c82163"
-					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -8706,6 +9113,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "https://www.digikey.ca/en/products/detail/stackpole-electronics-inc/RMCF0805FT120R/1712658"
+			(at 245.11 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5e008054-db7f-40e6-b962-6c6300d566a5")
 		)
@@ -8788,6 +9206,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "mounting_hardware/mounting_hole"
+			(at 135.89 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "Can-PPM Gateway"
 				(path "/4e8f7945-8584-4814-9acc-56d947c82163"
@@ -8854,6 +9283,17 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 135.89 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "mounting_hardware/mounting_hole"
 			(at 135.89 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -9297,7 +9737,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.tme.com/Document/7d9d972ae3468777f69ec2ee99897652/XT30U-M.pdf"
 			(at 30.48 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9570,6 +10010,17 @@
 			)
 		)
 		(property "Digikey" "https://www.digikey.ca/en/products/detail/samsung-electro-mechanics/CL21B106KOQNNNE/3888530"
+			(at 63.5 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "https://www.digikey.ca/en/products/detail/samsung-electro-mechanics/CL21B106KOQNNNE/3888530"
 			(at 63.5 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -9896,6 +10347,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "connector/pin_header_socket"
+			(at 43.18 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0b4ce55b-5db8-4ebd-bb3a-7a896bf2c44c")
 		)
@@ -9990,7 +10452,7 @@
 				)
 			)
 		)
-		(property "Digikey" "https://www.digikey.ca/en/products/detail/assmann-wsw-components/A-28-LC-TT/821758"
+		(property "Note" ""
 			(at 147.32 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10001,7 +10463,7 @@
 				)
 			)
 		)
-		(property "Note" "Digkey link is for socket. We have the MCU. Ask Jonah"
+		(property "KiLib_Generator" ""
 			(at 147.32 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10179,100 +10641,6 @@
 			(project "Can-PPM Gateway"
 				(path "/4e8f7945-8584-4814-9acc-56d947c82163"
 					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 102.87 128.27 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e3922e26-e3bf-48cc-b2c2-b6716776f165")
-		(property "Reference" "J5"
-			(at 102.235 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 102.235 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 102.87 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://content.harwin.com/m/847482046069c548/original/PD008-Product-Datasheet-INDESS-range-M20-and-M22-BBi.pdf"
-			(at 102.87 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 102.87 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey" "https://www.digikey.ca/en/products/detail/harwin-inc/M20-9990346/3728228"
-			(at 102.87 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c61ece74-b39e-4202-8aeb-4e45307164a8")
-		)
-		(pin "3"
-			(uuid "349afe87-768b-418b-a59d-1c2f6238e7ff")
-		)
-		(pin "1"
-			(uuid "dd75a661-c736-4741-b980-abe470013f44")
-		)
-		(instances
-			(project "Can-PPM Gateway"
-				(path "/4e8f7945-8584-4814-9acc-56d947c82163"
-					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -10644,6 +11012,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "https://www.digikey.ca/en/products/detail/te-connectivity-passive-product/CRGCQ0805J470R/8576734"
+			(at 82.55 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "de336c80-8b51-4a9b-89b8-7a32413a27ae")
 		)
@@ -10726,7 +11105,7 @@
 				)
 			)
 		)
-		(property "Digikey" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/865080345012/5728017"
+		(property "KiLib_Generator" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/865080345012/5728017"
 			(at 53.34 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -10899,6 +11278,17 @@
 			)
 		)
 		(property "Digikey" "https://www.digikey.ca/en/products/detail/kemet/C0805C104K5RACTU/411169"
+			(at 193.04 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "https://www.digikey.ca/en/products/detail/kemet/C0805C104K5RACTU/411169"
 			(at 193.04 34.29 0)
 			(hide yes)
 			(show_name no)

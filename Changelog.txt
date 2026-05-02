@@ -8,3 +8,13 @@ Rev 1.1:
   - Had extra space, why not add a third bit. We are now planning to use quite a few of these, so that extra bit might come in handy
 - Replaced screw terminal for CAN with 2-pin Molex SL
   - This is what most FIRST robotics teams use. Molex donates kits for them. Hoping they'll send us one. Potentially will come with a fancy crimping tool, would come in handy.
+
+Rev 1.2:
+- Replaced CAN connector (Molex SL) with variant without support pegs
+  - Support pegs were taking a huge amount of board area, were larger than the board's mounting holes
+- Flipped CAN connector (Molex SL) so that latch faces outside of board
+  - Makes it easier to unplug
+- Added 3rd servo connection
+- Created a custom shroud for servo connectors
+  - Gives plugs an interference fit, will hopefully make it harder for them to come unplugged
+- Moved mounting holes to a clean distance apart (40mm x 24mm)
