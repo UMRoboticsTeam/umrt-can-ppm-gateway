@@ -1,0 +1,44 @@
+# MPLAB X private computer-specific settings
+**/nbproject/private/
+
+# MPLAB X generated Makefiles and packaging scripts
+**/nbproject/Makefile-*.mk
+**/nbproject/Package-*.bash
+**/nbproject/Makefile-genesis.properties
+
+# MPLAB X build output
+**/build/
+**/dist/
+**/nbbuild/
+**/nbdist/
+**/disassembly/
+**/.generated_files/
+
+# XC8 compiler-generated files
+*.d
+*.o
+*.obj
+*.elf
+*.hex
+*.map
+*.lst
+*.sdb
+*.sym
+*.p1
+*.pre
+*.obj.dmp
+
+# Debug and trace files
+*.log
+*.log.inx
+*.inx
+*.dump
+
+# Temporary and backup files
+*~
+*.bak
+*.tmp
+
+# Operating-system files
+.DS_Store
+Thumbs.db
