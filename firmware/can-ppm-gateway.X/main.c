@@ -5,9 +5,6 @@
 #include "protocol.h"
 #include "servo.h"
 
-//#define _XTAL_FREQ 64000000UL //temporary define for testing
-
-
 void __interrupt() gateway_isr(void)
 {
     if (((PIE4 & 0x01u) != 0u) && ((PIR4 & 0x01u) != 0u)) {
@@ -32,19 +29,6 @@ void main(void)
     INTCON0 |= 0x80u;
 
     while (1) {
-//        //Testing Purposes
-//                servo_set_angle_raw(1u, 0u); //1.0ms
-////                servo_set_angle_raw(0u, 0u); //1.0ms
-//                __delay_ms(3000);
-//                
-//                servo_set_angle_raw(1u, 32000u); //1.5ms
-////                servo_set_angle_raw(0u, 32000u); //1.5ms
-//                __delay_ms(3000);
-//                
-//                servo_set_angle_raw(1u, 64000u); //2.0ms
-////                servo_set_angle_raw(0u, 64000u); //2.0ms
-//                __delay_ms(3000);
-        
         if (can_receive(&frame)) {
             if (gateway_parse_frame(frame.id,
                                     frame.extended,

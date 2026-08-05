@@ -3,7 +3,6 @@
 #include <stddef.h>
 
 #include "board_config.h"
-#include "crc8_j1850.h"
 
 #define J1939_R_BIT 25u
 #define J1939_DP_BIT 24u
@@ -56,10 +55,7 @@ gateway_parse_result_t gateway_parse_frame(uint32_t can_id,
         return GATEWAY_PARSE_BAD_LENGTH;
     }
 
-    if (crc8_j1850(data, 7u) != data[7]) {
-        return GATEWAY_PARSE_BAD_CRC;
-    }
-
+    /* Byte 7 is retained for payload compatibility but intentionally ignored. */
     servo_index = data[0];
     set_angle_raw = (uint16_t)data[1] | ((uint16_t)data[2] << 8);
 

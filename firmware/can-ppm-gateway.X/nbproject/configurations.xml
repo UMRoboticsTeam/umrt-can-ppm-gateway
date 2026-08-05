@@ -18,7 +18,6 @@
       <itemPath>src/board.h</itemPath>
       <itemPath>src/board_config.h</itemPath>
       <itemPath>src/can_pic18f25k83.h</itemPath>
-      <itemPath>src/crc8_j1850.h</itemPath>
       <itemPath>src/protocol.h</itemPath>
       <itemPath>src/servo.h</itemPath>
     </logicalFolder>
@@ -51,7 +50,6 @@
       <itemPath>main.c</itemPath>
       <itemPath>src/board.c</itemPath>
       <itemPath>src/can_pic18f25k83.c</itemPath>
-      <itemPath>src/crc8_j1850.c</itemPath>
       <itemPath>src/protocol.c</itemPath>
       <itemPath>src/servo.c</itemPath>
     </logicalFolder>
