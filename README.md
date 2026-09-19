@@ -8,7 +8,7 @@ The gateway uses Classic CAN at **500 kbit/s**, **29-bit extended identifiers**,
 
 The MPLAB X project uses the XC8 compiler and can be programmed with an MPLAB Snap. The [hardware branch](https://github.com/UMRoboticsTeam/umrt-can-ppm-gateway/tree/hardware) contains the PCB and schematic.
 
-There are no comments in the code itself. If you are digging deeper into the and something does not make sense ask one of our good AI friends.
+There are no comments in the code itself. If you are digging deeper into the code or something does not make sense ask one of our good AI friends whom I also used to create and polish this README, which also means take things written here with a grain of salt.
 
 ## 2. Firmware Files
 
